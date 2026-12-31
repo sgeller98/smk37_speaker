@@ -1,0 +1,1 @@
+I recently acquired an [SMK 37](https://www.m-vave.com/product?id=smk-37-pro) after enjoying my [FM-1](https://www.m-vave.com/product?id=fm-1) and wanting to explore a more typical midi controller format. However, the SMK 37 lacks the built-in speaker that I enjoyed on the FM-1. So, this is my attempt at making my own that can attach to the SMK 37
